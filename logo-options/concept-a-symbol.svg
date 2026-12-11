@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-a">
+  <title id="title-a">MediLens Concept A: The Focused Capsule</title>
+  <!-- Outer Optical Lens Ring -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 20
+    A 108 108 0 1 1 127.9 20 Z
+    M 128 40
+    A 88 88 0 1 0 128.1 40 Z
+  "/>
+  <!-- Focus notches on 4 cardinal directions -->
+  <rect x="122" y="10" width="12" height="15" rx="3" fill="#0F172A"/>
+  <rect x="122" y="231" width="12" height="15" rx="3" fill="#0F172A"/>
+  <rect x="10" y="122" width="15" height="12" rx="3" fill="#0F172A"/>
+  <rect x="231" y="122" width="15" height="12" rx="3" fill="#0F172A"/>
+  <!-- Center: Rounded Medical Cross with central aperture hole -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 96 106
+    L 106 106 L 106 96
+    A 22 22 0 0 1 150 96
+    L 150 106 L 160 106
+    A 22 22 0 0 1 160 150
+    L 150 150 L 150 160
+    A 22 22 0 0 1 106 160
+    L 106 150 L 96 150
+    A 22 22 0 0 1 96 106 Z
+    M 128 112
+    A 16 16 0 1 0 128.1 112 Z
+  "/>
+  <!-- Center focus pupil dot inside aperture -->
+  <circle cx="128" cy="128" r="7" fill="#0F172A"/>
+</svg>

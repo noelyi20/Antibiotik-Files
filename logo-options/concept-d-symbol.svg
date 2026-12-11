@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-d">
+  <title id="title-d">MediLens Concept D: The Overlapping Lenses</title>
+  <!-- Left Lens Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 100 48
+    A 80 80 0 1 1 99.9 48 Z
+    M 100 68
+    A 60 60 0 1 0 100.1 68 Z
+  "/>
+  <!-- Right Lens Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 156 48
+    A 80 80 0 1 1 155.9 48 Z
+    M 156 68
+    A 60 60 0 1 0 156.1 68 Z
+  "/>
+  <!-- Central Focus Medical Cross inside the convergence zone -->
+  <path fill="#0F172A" d="
+    M 116 117
+    L 121 117 L 121 112
+    A 7 7 0 0 1 135 112
+    L 135 117 L 140 117
+    A 7 7 0 0 1 140 139
+    L 135 139 L 135 144
+    A 7 7 0 0 1 121 144
+    L 121 139 L 116 139
+    A 7 7 0 0 1 116 117 Z
+  "/>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-c">
+  <title id="title-c">MediLens Concept C: The Clarity Crosshair</title>
+  <!-- Central Medical Plus Mark (unified path) -->
+  <path fill="#0F172A" d="
+    M 92 107
+    L 107 107 L 107 92
+    A 15 15 0 0 1 149 92
+    L 149 107 L 164 107
+    A 15 15 0 0 1 164 149
+    L 149 149 L 149 164
+    A 15 15 0 0 1 107 164
+    L 107 149 L 92 149
+    A 15 15 0 0 1 92 107 Z
+  "/>
+  <!-- Top-Left Viewfinder Bracket -->
+  <path fill="#0F172A" d="
+    M 36 86
+    A 8 8 0 0 1 20 86
+    L 20 54
+    A 34 34 0 0 1 54 20
+    L 86 20
+    A 8 8 0 1 1 86 36
+    L 54 36
+    A 18 18 0 0 0 36 54
+    Z
+  "/>
+  <!-- Top-Right Viewfinder Bracket -->
+  <path fill="#0F172A" d="
+    M 170 20
+    A 8 8 0 0 1 170 36
+    L 202 36
+    A 18 18 0 0 1 220 54
+    L 220 86
+    A 8 8 0 1 1 236 86
+    L 236 54
+    A 34 34 0 0 0 202 20
+    Z
+  "/>
+  <!-- Bottom-Left Viewfinder Bracket -->
+  <path fill="#0F172A" d="
+    M 20 170
+    A 8 8 0 0 1 36 170
+    L 36 202
+    A 18 18 0 0 0 54 220
+    L 86 220
+    A 8 8 0 1 1 86 236
+    L 54 236
+    A 34 34 0 0 1 20 202
+    Z
+  "/>
+  <!-- Bottom-Right Viewfinder Bracket -->
+  <path fill="#0F172A" d="
+    M 220 170
+    A 8 8 0 0 1 236 170
+    L 236 202
+    A 34 34 0 0 1 202 236
+    L 170 236
+    A 8 8 0 1 1 170 220
+    L 202 220
+    A 18 18 0 0 0 220 202
+    Z
+  "/>
+</svg>

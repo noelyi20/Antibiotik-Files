@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 256" width="768" height="256" role="img">
+  <g transform="translate(16, 28) scale(0.78125)">
+    
+  <title id="title-j">MediLens Concept J: The Reticle Eye</title>
+  <!-- Almond Eye Outer Frame (Compound evenodd path) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 24 128
+    C 52 70, 96 46, 128 46
+    C 160 46, 204 70, 232 128
+    C 204 186, 160 210, 128 210
+    C 96 210, 52 186, 24 128 Z
+    M 46 128
+    C 72 82, 102 66, 128 66
+    C 154 66, 184 82, 210 128
+    C 184 174, 154 190, 128 190
+    C 102 190, 72 174, 46 128 Z
+  "/>
+  <!-- Central Circular Iris & Embedded Medical Plus -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 88
+    A 40 40 0 1 1 127.9 88 Z
+    M 120 106
+    L 124 106 L 124 102
+    A 4 4 0 0 1 132 102
+    L 132 106 L 136 106
+    A 4 4 0 0 1 140 110
+    L 140 124
+    L 144 124
+    A 4 4 0 0 1 148 128
+    A 4 4 0 0 1 144 132
+    L 140 132
+    L 140 146
+    A 4 4 0 0 1 136 150
+    L 132 150
+    L 132 154
+    A 4 4 0 0 1 124 154
+    L 124 150
+    L 120 150
+    A 4 4 0 0 1 116 146
+    L 116 132
+    L 112 132
+    A 4 4 0 0 1 108 128
+    A 4 4 0 0 1 112 124
+    L 116 124
+    L 116 110
+    A 4 4 0 0 1 120 106 Z
+  "/>
+  <!-- Precision Optical Reticle Ticks (Top, Bottom, Left, Right) -->
+  <rect x="126" y="66" width="4" height="14" rx="2" fill="#0F172A" />
+  <rect x="126" y="176" width="4" height="14" rx="2" fill="#0F172A" />
+  <rect x="54" y="126" width="16" height="4" rx="2" fill="#0F172A" />
+  <rect x="186" y="126" width="16" height="4" rx="2" fill="#0F172A" />
+
+  </g>
+  <g fill="#0F172A" transform="translate(236, 0)">
+    <text x="0" y="146" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5">Medi<tspan fill="#0284C7">Lens</tspan></text>
+    <circle cx="360" cy="100" r="8" fill="#0284C7" />
+    <text x="4" y="184" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" letter-spacing="3.5" fill="#64748B">KENALI OBAT, PAHAMI MANFAATNYA</text>
+  </g>
+</svg>

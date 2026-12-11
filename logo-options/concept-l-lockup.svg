@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 256" width="768" height="256" role="img">
+  <g transform="translate(16, 28) scale(0.78125)">
+    
+  <title id="title-l">MediLens Concept L: The Capsule-Cross Iris</title>
+  <!-- Almond Eye Outer Lens Frame (Compound evenodd path) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 24 128
+    C 52 70, 96 46, 128 46
+    C 160 46, 204 70, 232 128
+    C 204 186, 160 210, 128 210
+    C 96 210, 52 186, 24 128 Z
+    M 46 128
+    C 72 82, 102 66, 128 66
+    C 154 66, 184 82, 210 128
+    C 184 174, 154 190, 128 190
+    C 102 190, 72 174, 46 128 Z
+  "/>
+  <!-- Circular Iris Aperture Ring -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 80
+    A 48 48 0 1 1 127.9 80 Z
+    M 128 88
+    A 40 40 0 1 0 128.1 88 Z
+  "/>
+  <!-- Iconic Medical Cross formed by 4 Pill Capsule Lobes -->
+  <path fill="#0F172A" d="
+    M 121 105
+    A 7 7 0 0 1 135 105
+    L 135 121
+    L 151 121
+    A 7 7 0 0 1 151 135
+    L 135 135
+    L 135 151
+    A 7 7 0 0 1 121 151
+    L 121 135
+    L 105 135
+    A 7 7 0 0 1 105 121
+    L 121 121 Z
+  "/>
+
+  </g>
+  <g fill="#0F172A" transform="translate(236, 0)">
+    <text x="0" y="146" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5">Medi<tspan fill="#0284C7">Lens</tspan></text>
+    <circle cx="360" cy="100" r="8" fill="#0284C7" />
+    <text x="4" y="184" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" letter-spacing="3.5" fill="#64748B">KENALI OBAT, PAHAMI MANFAATNYA</text>
+  </g>
+</svg>

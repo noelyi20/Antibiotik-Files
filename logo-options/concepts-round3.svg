@@ -1,0 +1,649 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="984" viewBox="0 0 1600 984"><defs><filter id="grey"><feColorMatrix type="saturate" values="0"/></filter></defs><rect width="1600" height="984" fill="#f7f7f4"/><text x="60" y="78" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#161616">MediLens - Opsi Konsep Logo (Tahap 3)</text><text x="60" y="116" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6b6b6b">Eksplorasi Biomorphic, Kontinuitas &amp; Monogram Presisi</text><rect x="60" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#161616" stroke-width="2"/><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-g" viewBox="0 0 256 256" x="90" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c0-title-g">MediLens Concept G: The Eye of Clarity</title>
+  <!-- Upper & Lower Eyelid Arcs (evenodd eye silhouette) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 20 128
+    C 50 64, 96 44, 128 44
+    C 160 44, 206 64, 236 128
+    C 206 192, 160 212, 128 212
+    C 96 212, 50 192, 20 128 Z
+    M 46 128
+    C 72 82, 104 66, 128 66
+    C 152 66, 184 82, 210 128
+    C 184 174, 152 190, 128 190
+    C 104 190, 72 174, 46 128 Z
+  "/>
+  <!-- Iris Focus Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 84
+    A 44 44 0 1 1 127.9 84 Z
+    M 128 98
+    A 30 30 0 1 0 128.1 98 Z
+  "/>
+  <!-- Central Focus Medical Cross inside Iris -->
+  <path fill="#0F172A" d="
+    M 118 114
+    L 122 114 L 122 110
+    A 6 6 0 0 1 134 110
+    L 134 114 L 138 114
+    A 6 6 0 0 1 144 120
+    L 144 124 L 148 124
+    A 6 6 0 0 1 148 132
+    L 144 132 L 144 136
+    A 6 6 0 0 1 138 142
+    L 134 142 L 134 146
+    A 6 6 0 0 1 122 146
+    L 122 142 L 118 142
+    A 6 6 0 0 1 112 136
+    L 112 132 L 108 132
+    A 6 6 0 0 1 108 124
+    L 112 124 L 112 120
+    A 6 6 0 0 1 118 114 Z
+  "/>
+</svg></g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="Concept G-title" viewBox="0 0 768 256" x="90" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l0-Concept G-title">MediLens Lockup - Concept G</title>
+  <!-- Symbol on left -->
+  <g transform="translate(24, 28) scale(0.78)">
+    <!-- Upper & Lower Eyelid Arcs (evenodd eye silhouette) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 20 128
+    C 50 64, 96 44, 128 44
+    C 160 44, 206 64, 236 128
+    C 206 192, 160 212, 128 212
+    C 96 212, 50 192, 20 128 Z
+    M 46 128
+    C 72 82, 104 66, 128 66
+    C 152 66, 184 82, 210 128
+    C 184 174, 152 190, 128 190
+    C 104 190, 72 174, 46 128 Z
+  "/>
+  <!-- Iris Focus Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 84
+    A 44 44 0 1 1 127.9 84 Z
+    M 128 98
+    A 30 30 0 1 0 128.1 98 Z
+  "/>
+  <!-- Central Focus Medical Cross inside Iris -->
+  <path fill="#0F172A" d="
+    M 118 114
+    L 122 114 L 122 110
+    A 6 6 0 0 1 134 110
+    L 134 114 L 138 114
+    A 6 6 0 0 1 144 120
+    L 144 124 L 148 124
+    A 6 6 0 0 1 148 132
+    L 144 132 L 144 136
+    A 6 6 0 0 1 138 142
+    L 134 142 L 134 146
+    A 6 6 0 0 1 122 146
+    L 122 142 L 118 142
+    A 6 6 0 0 1 112 136
+    L 112 132 L 108 132
+    A 6 6 0 0 1 108 124
+    L 112 124 L 112 120
+    A 6 6 0 0 1 118 114 Z
+  "/>
+  </g>
+  <!-- Brand Typography -->
+  <text x="244" y="132" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="#0F172A" letter-spacing="-1.5">
+    Medi<tspan font-weight="700">Lens</tspan>
+  </text>
+  <circle cx="612" cy="106" r="8" fill="#0F172A"/>
+  <text x="246" y="176" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#64748B" letter-spacing="3.5">
+    KENALI OBAT, PAHAMI MANFAATNYA
+  </text>
+</svg></g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-g" viewBox="0 0 256 256" x="90" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s064-title-g">MediLens Concept G: The Eye of Clarity</title>
+  <!-- Upper & Lower Eyelid Arcs (evenodd eye silhouette) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 20 128
+    C 50 64, 96 44, 128 44
+    C 160 44, 206 64, 236 128
+    C 206 192, 160 212, 128 212
+    C 96 212, 50 192, 20 128 Z
+    M 46 128
+    C 72 82, 104 66, 128 66
+    C 152 66, 184 82, 210 128
+    C 184 174, 152 190, 128 190
+    C 104 190, 72 174, 46 128 Z
+  "/>
+  <!-- Iris Focus Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 84
+    A 44 44 0 1 1 127.9 84 Z
+    M 128 98
+    A 30 30 0 1 0 128.1 98 Z
+  "/>
+  <!-- Central Focus Medical Cross inside Iris -->
+  <path fill="#0F172A" d="
+    M 118 114
+    L 122 114 L 122 110
+    A 6 6 0 0 1 134 110
+    L 134 114 L 138 114
+    A 6 6 0 0 1 144 120
+    L 144 124 L 148 124
+    A 6 6 0 0 1 148 132
+    L 144 132 L 144 136
+    A 6 6 0 0 1 138 142
+    L 134 142 L 134 146
+    A 6 6 0 0 1 122 146
+    L 122 142 L 118 142
+    A 6 6 0 0 1 112 136
+    L 112 132 L 108 132
+    A 6 6 0 0 1 108 124
+    L 112 124 L 112 120
+    A 6 6 0 0 1 118 114 Z
+  "/>
+</svg></g><text x="122" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-g" viewBox="0 0 256 256" x="180" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s032-title-g">MediLens Concept G: The Eye of Clarity</title>
+  <!-- Upper & Lower Eyelid Arcs (evenodd eye silhouette) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 20 128
+    C 50 64, 96 44, 128 44
+    C 160 44, 206 64, 236 128
+    C 206 192, 160 212, 128 212
+    C 96 212, 50 192, 20 128 Z
+    M 46 128
+    C 72 82, 104 66, 128 66
+    C 152 66, 184 82, 210 128
+    C 184 174, 152 190, 128 190
+    C 104 190, 72 174, 46 128 Z
+  "/>
+  <!-- Iris Focus Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 84
+    A 44 44 0 1 1 127.9 84 Z
+    M 128 98
+    A 30 30 0 1 0 128.1 98 Z
+  "/>
+  <!-- Central Focus Medical Cross inside Iris -->
+  <path fill="#0F172A" d="
+    M 118 114
+    L 122 114 L 122 110
+    A 6 6 0 0 1 134 110
+    L 134 114 L 138 114
+    A 6 6 0 0 1 144 120
+    L 144 124 L 148 124
+    A 6 6 0 0 1 148 132
+    L 144 132 L 144 136
+    A 6 6 0 0 1 138 142
+    L 134 142 L 134 146
+    A 6 6 0 0 1 122 146
+    L 122 142 L 118 142
+    A 6 6 0 0 1 112 136
+    L 112 132 L 108 132
+    A 6 6 0 0 1 108 124
+    L 112 124 L 112 120
+    A 6 6 0 0 1 118 114 Z
+  "/>
+</svg></g><text x="196" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-g" viewBox="0 0 256 256" x="238" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s016-title-g">MediLens Concept G: The Eye of Clarity</title>
+  <!-- Upper & Lower Eyelid Arcs (evenodd eye silhouette) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 20 128
+    C 50 64, 96 44, 128 44
+    C 160 44, 206 64, 236 128
+    C 206 192, 160 212, 128 212
+    C 96 212, 50 192, 20 128 Z
+    M 46 128
+    C 72 82, 104 66, 128 66
+    C 152 66, 184 82, 210 128
+    C 184 174, 152 190, 128 190
+    C 104 190, 72 174, 46 128 Z
+  "/>
+  <!-- Iris Focus Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 84
+    A 44 44 0 1 1 127.9 84 Z
+    M 128 98
+    A 30 30 0 1 0 128.1 98 Z
+  "/>
+  <!-- Central Focus Medical Cross inside Iris -->
+  <path fill="#0F172A" d="
+    M 118 114
+    L 122 114 L 122 110
+    A 6 6 0 0 1 134 110
+    L 134 114 L 138 114
+    A 6 6 0 0 1 144 120
+    L 144 124 L 148 124
+    A 6 6 0 0 1 148 132
+    L 144 132 L 144 136
+    A 6 6 0 0 1 138 142
+    L 134 142 L 134 146
+    A 6 6 0 0 1 122 146
+    L 122 142 L 118 142
+    A 6 6 0 0 1 112 136
+    L 112 132 L 108 132
+    A 6 6 0 0 1 108 124
+    L 112 124 L 112 120
+    A 6 6 0 0 1 118 114 Z
+  "/>
+</svg></g><text x="246" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">A · The Eye of Clarity</text><text x="90.0" y="808" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#161616" letter-spacing="1.5">RECOMMENDED</text><text x="90.0" y="842" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">An eye of clarity formed by two curved</text><text x="90.0" y="868" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">capsule shells, focused on a central</text><text x="90.0" y="894" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">medical iris.</text><rect x="562.667" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-h" viewBox="0 0 256 256" x="592.667" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c1-title-h">MediLens Concept H: The Infinity Dose</title>
+  <!-- Left Loop: Medi (Pill / Cross enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 88 64
+    A 64 64 0 1 0 88 192
+    C 114 192, 134 168, 150 148
+    L 134 134
+    C 122 150, 108 170, 88 170
+    A 42 42 0 1 1 88 86
+    C 108 86, 122 106, 134 122
+    L 150 108
+    C 134 88, 114 64, 88 64 Z
+  "/>
+  <!-- Right Loop: Lens (Optical focus enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 64
+    C 142 64, 122 88, 106 108
+    L 122 122
+    C 134 106, 148 86, 168 86
+    A 42 42 0 1 1 168 170
+    C 148 170, 134 150, 122 134
+    L 106 148
+    C 122 168, 142 192, 168 192
+    A 64 64 0 1 0 168 64 Z
+  "/>
+  <!-- Left Center: Medical Plus (Medi) -->
+  <path fill="#0F172A" d="
+    M 78 116
+    L 82 116 L 82 112
+    A 6 6 0 0 1 94 112
+    L 94 116 L 98 116
+    A 6 6 0 0 1 104 122
+    L 104 126 L 108 126
+    A 6 6 0 0 1 108 130
+    L 104 130 L 104 134
+    A 6 6 0 0 1 98 140
+    L 94 140 L 94 144
+    A 6 6 0 0 1 82 144
+    L 82 140 L 78 140
+    A 6 6 0 0 1 72 134
+    L 72 130 L 68 130
+    A 6 6 0 0 1 68 126
+    L 72 126 L 72 122
+    A 6 6 0 0 1 78 116 Z
+  "/>
+  <!-- Right Center: Focal Aperture (Lens) -->
+  <circle cx="168" cy="128" r="16" fill="#0F172A"/>
+  <!-- Inner negative hole in aperture -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 110
+    A 18 18 0 1 1 167.9 110 Z
+    M 168 120
+    A 8 8 0 1 0 168.1 120 Z
+  "/>
+</svg></g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="Concept H-title" viewBox="0 0 768 256" x="592.667" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l1-Concept H-title">MediLens Lockup - Concept H</title>
+  <!-- Symbol on left -->
+  <g transform="translate(24, 28) scale(0.78)">
+    <!-- Left Loop: Medi (Pill / Cross enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 88 64
+    A 64 64 0 1 0 88 192
+    C 114 192, 134 168, 150 148
+    L 134 134
+    C 122 150, 108 170, 88 170
+    A 42 42 0 1 1 88 86
+    C 108 86, 122 106, 134 122
+    L 150 108
+    C 134 88, 114 64, 88 64 Z
+  "/>
+  <!-- Right Loop: Lens (Optical focus enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 64
+    C 142 64, 122 88, 106 108
+    L 122 122
+    C 134 106, 148 86, 168 86
+    A 42 42 0 1 1 168 170
+    C 148 170, 134 150, 122 134
+    L 106 148
+    C 122 168, 142 192, 168 192
+    A 64 64 0 1 0 168 64 Z
+  "/>
+  <!-- Left Center: Medical Plus (Medi) -->
+  <path fill="#0F172A" d="
+    M 78 116
+    L 82 116 L 82 112
+    A 6 6 0 0 1 94 112
+    L 94 116 L 98 116
+    A 6 6 0 0 1 104 122
+    L 104 126 L 108 126
+    A 6 6 0 0 1 108 130
+    L 104 130 L 104 134
+    A 6 6 0 0 1 98 140
+    L 94 140 L 94 144
+    A 6 6 0 0 1 82 144
+    L 82 140 L 78 140
+    A 6 6 0 0 1 72 134
+    L 72 130 L 68 130
+    A 6 6 0 0 1 68 126
+    L 72 126 L 72 122
+    A 6 6 0 0 1 78 116 Z
+  "/>
+  <!-- Right Center: Focal Aperture (Lens) -->
+  <circle cx="168" cy="128" r="16" fill="#0F172A"/>
+  <!-- Inner negative hole in aperture -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 110
+    A 18 18 0 1 1 167.9 110 Z
+    M 168 120
+    A 8 8 0 1 0 168.1 120 Z
+  "/>
+  </g>
+  <!-- Brand Typography -->
+  <text x="244" y="132" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="#0F172A" letter-spacing="-1.5">
+    Medi<tspan font-weight="700">Lens</tspan>
+  </text>
+  <circle cx="612" cy="106" r="8" fill="#0F172A"/>
+  <text x="246" y="176" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#64748B" letter-spacing="3.5">
+    KENALI OBAT, PAHAMI MANFAATNYA
+  </text>
+</svg></g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-h" viewBox="0 0 256 256" x="592.667" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s164-title-h">MediLens Concept H: The Infinity Dose</title>
+  <!-- Left Loop: Medi (Pill / Cross enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 88 64
+    A 64 64 0 1 0 88 192
+    C 114 192, 134 168, 150 148
+    L 134 134
+    C 122 150, 108 170, 88 170
+    A 42 42 0 1 1 88 86
+    C 108 86, 122 106, 134 122
+    L 150 108
+    C 134 88, 114 64, 88 64 Z
+  "/>
+  <!-- Right Loop: Lens (Optical focus enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 64
+    C 142 64, 122 88, 106 108
+    L 122 122
+    C 134 106, 148 86, 168 86
+    A 42 42 0 1 1 168 170
+    C 148 170, 134 150, 122 134
+    L 106 148
+    C 122 168, 142 192, 168 192
+    A 64 64 0 1 0 168 64 Z
+  "/>
+  <!-- Left Center: Medical Plus (Medi) -->
+  <path fill="#0F172A" d="
+    M 78 116
+    L 82 116 L 82 112
+    A 6 6 0 0 1 94 112
+    L 94 116 L 98 116
+    A 6 6 0 0 1 104 122
+    L 104 126 L 108 126
+    A 6 6 0 0 1 108 130
+    L 104 130 L 104 134
+    A 6 6 0 0 1 98 140
+    L 94 140 L 94 144
+    A 6 6 0 0 1 82 144
+    L 82 140 L 78 140
+    A 6 6 0 0 1 72 134
+    L 72 130 L 68 130
+    A 6 6 0 0 1 68 126
+    L 72 126 L 72 122
+    A 6 6 0 0 1 78 116 Z
+  "/>
+  <!-- Right Center: Focal Aperture (Lens) -->
+  <circle cx="168" cy="128" r="16" fill="#0F172A"/>
+  <!-- Inner negative hole in aperture -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 110
+    A 18 18 0 1 1 167.9 110 Z
+    M 168 120
+    A 8 8 0 1 0 168.1 120 Z
+  "/>
+</svg></g><text x="624.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-h" viewBox="0 0 256 256" x="682.667" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s132-title-h">MediLens Concept H: The Infinity Dose</title>
+  <!-- Left Loop: Medi (Pill / Cross enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 88 64
+    A 64 64 0 1 0 88 192
+    C 114 192, 134 168, 150 148
+    L 134 134
+    C 122 150, 108 170, 88 170
+    A 42 42 0 1 1 88 86
+    C 108 86, 122 106, 134 122
+    L 150 108
+    C 134 88, 114 64, 88 64 Z
+  "/>
+  <!-- Right Loop: Lens (Optical focus enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 64
+    C 142 64, 122 88, 106 108
+    L 122 122
+    C 134 106, 148 86, 168 86
+    A 42 42 0 1 1 168 170
+    C 148 170, 134 150, 122 134
+    L 106 148
+    C 122 168, 142 192, 168 192
+    A 64 64 0 1 0 168 64 Z
+  "/>
+  <!-- Left Center: Medical Plus (Medi) -->
+  <path fill="#0F172A" d="
+    M 78 116
+    L 82 116 L 82 112
+    A 6 6 0 0 1 94 112
+    L 94 116 L 98 116
+    A 6 6 0 0 1 104 122
+    L 104 126 L 108 126
+    A 6 6 0 0 1 108 130
+    L 104 130 L 104 134
+    A 6 6 0 0 1 98 140
+    L 94 140 L 94 144
+    A 6 6 0 0 1 82 144
+    L 82 140 L 78 140
+    A 6 6 0 0 1 72 134
+    L 72 130 L 68 130
+    A 6 6 0 0 1 68 126
+    L 72 126 L 72 122
+    A 6 6 0 0 1 78 116 Z
+  "/>
+  <!-- Right Center: Focal Aperture (Lens) -->
+  <circle cx="168" cy="128" r="16" fill="#0F172A"/>
+  <!-- Inner negative hole in aperture -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 110
+    A 18 18 0 1 1 167.9 110 Z
+    M 168 120
+    A 8 8 0 1 0 168.1 120 Z
+  "/>
+</svg></g><text x="698.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-h" viewBox="0 0 256 256" x="740.667" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s116-title-h">MediLens Concept H: The Infinity Dose</title>
+  <!-- Left Loop: Medi (Pill / Cross enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 88 64
+    A 64 64 0 1 0 88 192
+    C 114 192, 134 168, 150 148
+    L 134 134
+    C 122 150, 108 170, 88 170
+    A 42 42 0 1 1 88 86
+    C 108 86, 122 106, 134 122
+    L 150 108
+    C 134 88, 114 64, 88 64 Z
+  "/>
+  <!-- Right Loop: Lens (Optical focus enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 64
+    C 142 64, 122 88, 106 108
+    L 122 122
+    C 134 106, 148 86, 168 86
+    A 42 42 0 1 1 168 170
+    C 148 170, 134 150, 122 134
+    L 106 148
+    C 122 168, 142 192, 168 192
+    A 64 64 0 1 0 168 64 Z
+  "/>
+  <!-- Left Center: Medical Plus (Medi) -->
+  <path fill="#0F172A" d="
+    M 78 116
+    L 82 116 L 82 112
+    A 6 6 0 0 1 94 112
+    L 94 116 L 98 116
+    A 6 6 0 0 1 104 122
+    L 104 126 L 108 126
+    A 6 6 0 0 1 108 130
+    L 104 130 L 104 134
+    A 6 6 0 0 1 98 140
+    L 94 140 L 94 144
+    A 6 6 0 0 1 82 144
+    L 82 140 L 78 140
+    A 6 6 0 0 1 72 134
+    L 72 130 L 68 130
+    A 6 6 0 0 1 68 126
+    L 72 126 L 72 122
+    A 6 6 0 0 1 78 116 Z
+  "/>
+  <!-- Right Center: Focal Aperture (Lens) -->
+  <circle cx="168" cy="128" r="16" fill="#0F172A"/>
+  <!-- Inner negative hole in aperture -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 110
+    A 18 18 0 1 1 167.9 110 Z
+    M 168 120
+    A 8 8 0 1 0 168.1 120 Z
+  "/>
+</svg></g><text x="748.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="592.6666666666667" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">B · The Infinity Dose</text><text x="592.6666666666667" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A continuous infinity ribbon connecting a</text><text x="592.6666666666667" y="840" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">scheduled dose loop with an optical focus</text><text x="592.6666666666667" y="866" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">lens.</text><rect x="1065.33" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-i" viewBox="0 0 256 256" x="1095.33" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c2-title-i">MediLens Concept I: The Modern M-Prism</title>
+  <!-- Circular Optical Lens Frame (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 20
+    A 108 108 0 1 1 127.9 20 Z
+    M 128 42
+    A 86 86 0 1 0 128.1 42 Z
+  "/>
+  <!-- Inscribed Precision Monogram M -->
+  <!-- Left Stem -->
+  <rect x="66" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Right Stem -->
+  <rect x="168" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Diagonal V-Prism Chevron -->
+  <path fill="#0F172A" d="
+    M 88 94
+    L 128 148
+    L 168 94
+    L 168 118
+    L 128 172
+    L 88 118
+    Z
+  "/>
+  <!-- Focal Aperture / Dot at Upper Vertex -->
+  <circle cx="128" cy="80" r="14" fill="#0F172A"/>
+</svg></g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="Concept I-title" viewBox="0 0 768 256" x="1095.33" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l2-Concept I-title">MediLens Lockup - Concept I</title>
+  <!-- Symbol on left -->
+  <g transform="translate(24, 28) scale(0.78)">
+    <!-- Circular Optical Lens Frame (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 20
+    A 108 108 0 1 1 127.9 20 Z
+    M 128 42
+    A 86 86 0 1 0 128.1 42 Z
+  "/>
+  <!-- Inscribed Precision Monogram M -->
+  <!-- Left Stem -->
+  <rect x="66" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Right Stem -->
+  <rect x="168" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Diagonal V-Prism Chevron -->
+  <path fill="#0F172A" d="
+    M 88 94
+    L 128 148
+    L 168 94
+    L 168 118
+    L 128 172
+    L 88 118
+    Z
+  "/>
+  <!-- Focal Aperture / Dot at Upper Vertex -->
+  <circle cx="128" cy="80" r="14" fill="#0F172A"/>
+  </g>
+  <!-- Brand Typography -->
+  <text x="244" y="132" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="#0F172A" letter-spacing="-1.5">
+    Medi<tspan font-weight="700">Lens</tspan>
+  </text>
+  <circle cx="612" cy="106" r="8" fill="#0F172A"/>
+  <text x="246" y="176" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#64748B" letter-spacing="3.5">
+    KENALI OBAT, PAHAMI MANFAATNYA
+  </text>
+</svg></g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-i" viewBox="0 0 256 256" x="1095.33" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s264-title-i">MediLens Concept I: The Modern M-Prism</title>
+  <!-- Circular Optical Lens Frame (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 20
+    A 108 108 0 1 1 127.9 20 Z
+    M 128 42
+    A 86 86 0 1 0 128.1 42 Z
+  "/>
+  <!-- Inscribed Precision Monogram M -->
+  <!-- Left Stem -->
+  <rect x="66" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Right Stem -->
+  <rect x="168" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Diagonal V-Prism Chevron -->
+  <path fill="#0F172A" d="
+    M 88 94
+    L 128 148
+    L 168 94
+    L 168 118
+    L 128 172
+    L 88 118
+    Z
+  "/>
+  <!-- Focal Aperture / Dot at Upper Vertex -->
+  <circle cx="128" cy="80" r="14" fill="#0F172A"/>
+</svg></g><text x="1127.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-i" viewBox="0 0 256 256" x="1185.33" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s232-title-i">MediLens Concept I: The Modern M-Prism</title>
+  <!-- Circular Optical Lens Frame (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 20
+    A 108 108 0 1 1 127.9 20 Z
+    M 128 42
+    A 86 86 0 1 0 128.1 42 Z
+  "/>
+  <!-- Inscribed Precision Monogram M -->
+  <!-- Left Stem -->
+  <rect x="66" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Right Stem -->
+  <rect x="168" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Diagonal V-Prism Chevron -->
+  <path fill="#0F172A" d="
+    M 88 94
+    L 128 148
+    L 168 94
+    L 168 118
+    L 128 172
+    L 88 118
+    Z
+  "/>
+  <!-- Focal Aperture / Dot at Upper Vertex -->
+  <circle cx="128" cy="80" r="14" fill="#0F172A"/>
+</svg></g><text x="1201.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-i" viewBox="0 0 256 256" x="1243.33" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s216-title-i">MediLens Concept I: The Modern M-Prism</title>
+  <!-- Circular Optical Lens Frame (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 20
+    A 108 108 0 1 1 127.9 20 Z
+    M 128 42
+    A 86 86 0 1 0 128.1 42 Z
+  "/>
+  <!-- Inscribed Precision Monogram M -->
+  <!-- Left Stem -->
+  <rect x="66" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Right Stem -->
+  <rect x="168" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Diagonal V-Prism Chevron -->
+  <path fill="#0F172A" d="
+    M 88 94
+    L 128 148
+    L 168 94
+    L 168 118
+    L 128 172
+    L 88 118
+    Z
+  "/>
+  <!-- Focal Aperture / Dot at Upper Vertex -->
+  <circle cx="128" cy="80" r="14" fill="#0F172A"/>
+</svg></g><text x="1251.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="1095.3333333333335" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">C · The Modern M-Prism</text><text x="1095.3333333333335" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A minimalist geometric M inscribed in a</text><text x="1095.3333333333335" y="840" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">circular lens silhouette, with a precision</text><text x="1095.3333333333335" y="866" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">focal vertex.</text></svg>

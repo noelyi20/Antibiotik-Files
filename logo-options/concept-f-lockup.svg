@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 256" width="768" height="256" role="img" aria-labelledby="Concept F-title">
+  <title id="Concept F-title">MediLens Lockup - Concept F</title>
+  <!-- Symbol on left -->
+  <g transform="translate(24, 28) scale(0.78)">
+    <!-- Protective Health Shield with Carved Medical Cross (true evenodd cutout) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 60 36
+    L 196 36
+    A 18 18 0 0 1 214 54
+    L 214 116
+    C 214 172, 168 214, 128 232
+    C 88 214, 42 172, 42 116
+    L 42 54
+    A 18 18 0 0 1 60 36 Z
+    M 112 72
+    L 144 72
+    A 8 8 0 0 1 152 80
+    L 152 104
+    L 176 104
+    A 8 8 0 0 1 184 112
+    L 184 144
+    A 8 8 0 0 1 176 152
+    L 152 152
+    L 152 176
+    A 8 8 0 0 1 144 184
+    L 112 184
+    A 8 8 0 0 1 104 176
+    L 104 152
+    L 80 152
+    A 8 8 0 0 1 72 144
+    L 72 112
+    A 8 8 0 0 1 80 104
+    L 104 104
+    L 104 80
+    A 8 8 0 0 1 112 72 Z
+  "/>
+  <!-- Central optical lens pupil inside the cross -->
+  <circle cx="128" cy="128" r="12" fill="#0F172A"/>
+  </g>
+  <!-- Brand Typography -->
+  <text x="244" y="132" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="#0F172A" letter-spacing="-1.5">
+    Medi<tspan font-weight="700">Lens</tspan>
+  </text>
+  <circle cx="612" cy="106" r="8" fill="#0F172A"/>
+  <text x="246" y="176" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#64748B" letter-spacing="3.5">
+    KENALI OBAT, PAHAMI MANFAATNYA
+  </text>
+</svg>

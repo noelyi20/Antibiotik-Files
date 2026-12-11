@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-g">
+  <title id="title-g">MediLens Concept G: The Eye of Clarity</title>
+  <!-- Upper & Lower Eyelid Arcs (evenodd eye silhouette) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 20 128
+    C 50 64, 96 44, 128 44
+    C 160 44, 206 64, 236 128
+    C 206 192, 160 212, 128 212
+    C 96 212, 50 192, 20 128 Z
+    M 46 128
+    C 72 82, 104 66, 128 66
+    C 152 66, 184 82, 210 128
+    C 184 174, 152 190, 128 190
+    C 104 190, 72 174, 46 128 Z
+  "/>
+  <!-- Iris Focus Ring (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 84
+    A 44 44 0 1 1 127.9 84 Z
+    M 128 98
+    A 30 30 0 1 0 128.1 98 Z
+  "/>
+  <!-- Central Focus Medical Cross inside Iris -->
+  <path fill="#0F172A" d="
+    M 118 114
+    L 122 114 L 122 110
+    A 6 6 0 0 1 134 110
+    L 134 114 L 138 114
+    A 6 6 0 0 1 144 120
+    L 144 124 L 148 124
+    A 6 6 0 0 1 148 132
+    L 144 132 L 144 136
+    A 6 6 0 0 1 138 142
+    L 134 142 L 134 146
+    A 6 6 0 0 1 122 146
+    L 122 142 L 118 142
+    A 6 6 0 0 1 112 136
+    L 112 132 L 108 132
+    A 6 6 0 0 1 108 124
+    L 112 124 L 112 120
+    A 6 6 0 0 1 118 114 Z
+  "/>
+</svg>
