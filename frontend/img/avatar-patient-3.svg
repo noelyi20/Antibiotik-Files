@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <circle cx="60" cy="60" r="58" fill="#FFF7ED" stroke="#FED7AA" stroke-width="3"/>
+  <circle cx="60" cy="46" r="22" fill="#FDBA74"/>
+  <!-- Wavy Hair -->
+  <path d="M38 42 C36 28 48 20 60 20 C72 20 84 28 82 42 C76 30 70 28 60 28 C50 28 44 32 38 42 Z" fill="#78350F"/>
+  <!-- Eyes -->
+  <circle cx="52" cy="46" r="2.5" fill="#1E293B"/>
+  <circle cx="68" cy="46" r="2.5" fill="#1E293B"/>
+  <!-- Smile -->
+  <path d="M53 56 Q60 62 67 56" fill="none" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+  <!-- Polo Shirt -->
+  <path d="M28 108 C28 86 42 78 60 78 C78 78 92 86 92 108 Z" fill="#EA580C"/>
+  <path d="M54 78 L60 90 L66 78 Z" fill="#FFF7ED"/>
+</svg>

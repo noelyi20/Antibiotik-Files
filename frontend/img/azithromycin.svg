@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="azithGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="azithBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" fill="#F8FAFC" rx="16"/>
+  <circle cx="200" cy="150" r="110" fill="#DBEAFE" opacity="0.4"/>
+
+  <!-- Box -->
+  <g filter="url(#cardShadow)">
+    <rect x="55" y="80" width="160" height="150" rx="10" fill="url(#azithGrad)" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M55 80 h160 v35 h-160 z" fill="url(#azithBlue)"/>
+    <text x="70" y="103" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">MAKROLIDA</text>
+    <text x="70" y="135" font-family="system-ui, sans-serif" font-size="15" font-weight="900" fill="#0F172A">AZITHROMYCIN</text>
+    <text x="70" y="152" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">500 mg</text>
+    <text x="70" y="172" font-family="system-ui, sans-serif" font-size="9" fill="#64748B">Tablet Salut Selaput</text>
+    <text x="70" y="195" font-family="system-ui, sans-serif" font-size="8.5" fill="#475569">Kotak 1 Strip @ 6 Tablet</text>
+    <circle cx="190" cy="140" r="11" fill="#DC2626" stroke="#000000" stroke-width="1.8"/>
+    <text x="190" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="900" fill="#000000" text-anchor="middle">K</text>
+  </g>
+
+  <!-- Film-coated Tablets in Blister -->
+  <g filter="url(#cardShadow)" transform="rotate(4 265 155)">
+    <rect x="185" y="85" width="160" height="140" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5"/>
+    <!-- 3 Oblong Tablets -->
+    <g transform="translate(205, 110)">
+      <rect x="0" y="0" width="40" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="20" y1="4" x2="20" y2="16" stroke="#94A3B8" stroke-width="1"/>
+    </g>
+    <g transform="translate(280, 110)">
+      <rect x="0" y="0" width="40" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="20" y1="4" x2="20" y2="16" stroke="#94A3B8" stroke-width="1"/>
+    </g>
+    <g transform="translate(242, 160)">
+      <rect x="0" y="0" width="40" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="20" y1="4" x2="20" y2="16" stroke="#94A3B8" stroke-width="1"/>
+    </g>
+    <text x="265" y="210" font-family="system-ui, sans-serif" font-size="8" fill="#475569" font-weight="bold" text-anchor="middle">AZITHROMYCIN 500mg</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <circle cx="60" cy="60" r="58" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="3"/>
+  <!-- Head -->
+  <circle cx="60" cy="44" r="21" fill="#FED7AA"/>
+  <!-- Neat Pharmacist Hair -->
+  <path d="M39 42 C39 28 48 22 60 22 C72 22 81 28 81 42 C77 32 70 28 60 28 C50 28 43 32 39 42 Z" fill="#0F172A"/>
+  <!-- Eyes -->
+  <circle cx="52" cy="45" r="2.5" fill="#0F172A"/>
+  <circle cx="68" cy="45" r="2.5" fill="#0F172A"/>
+  <!-- Professional Smile -->
+  <path d="M54 55 Q60 60 66 55" fill="none" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+  <!-- White Lab Coat / Jas Apoteker -->
+  <path d="M26 108 C26 84 40 76 60 76 C80 76 94 84 94 108 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Inner Blue Tie & Shirt -->
+  <path d="M54 76 L60 88 L66 76 Z" fill="#0284C7"/>
+  <!-- Green Rx / Cross Badge on Pocket -->
+  <rect x="70" y="86" width="14" height="14" rx="3" fill="#0284C7"/>
+  <path d="M77 89 v8 M73 93 h8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <rect width="400" height="300" fill="#F8FAFC" rx="16"/>
+  <circle cx="200" cy="150" r="100" fill="#EDE9FE" opacity="0.5"/>
+  <g filter="drop-shadow(0 8px 12px rgba(15,23,42,0.15))" transform="translate(140, 50)">
+    <rect x="40" y="0" width="40" height="25" rx="5" fill="#6D28D9"/>
+    <path d="M25 35 Q15 50 15 70 L15 170 Q15 185 30 185 L90 185 Q105 185 105 170 L105 70 Q105 50 95 35 Z" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+    <!-- Suspension Particles / Shake Notice -->
+    <rect x="25" y="80" width="70" height="75" rx="4" fill="#6D28D9" opacity="0.9"/>
+    <text x="60" y="105" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SUSPENSI</text>
+    <text x="60" y="122" font-family="system-ui, sans-serif" font-size="8" fill="#DDD6FE" text-anchor="middle">KOCOK DAHULU</text>
+    <circle cx="45" cy="138" r="3" fill="#FFFFFF"/>
+    <circle cx="60" cy="142" r="2.5" fill="#FFFFFF"/>
+    <circle cx="75" cy="137" r="3" fill="#FFFFFF"/>
+  </g>
+  <text x="200" y="270" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Sediaan Suspensi Rekonstitusi</text>
+</svg>

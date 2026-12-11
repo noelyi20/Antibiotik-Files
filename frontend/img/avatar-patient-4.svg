@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <circle cx="60" cy="60" r="58" fill="#FAF5FF" stroke="#E9D5FF" stroke-width="3"/>
+  <circle cx="60" cy="46" r="21" fill="#FED7AA"/>
+  <!-- Long Hair Behind & Front -->
+  <path d="M34 50 C34 26 46 20 60 20 C74 20 86 26 86 50 C86 70 82 84 82 84 L38 84 C38 84 34 70 34 50 Z" fill="#4C1D95"/>
+  <ellipse cx="60" cy="48" rx="17" ry="20" fill="#FED7AA"/>
+  <!-- Fringe -->
+  <path d="M43 38 Q60 44 77 38 C72 32 66 26 60 26 Q48 26 43 38 Z" fill="#4C1D95"/>
+  <!-- Eyes -->
+  <circle cx="53" cy="48" r="2.5" fill="#1E293B"/>
+  <circle cx="67" cy="48" r="2.5" fill="#1E293B"/>
+  <!-- Smile -->
+  <path d="M54 58 Q60 63 66 58" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round"/>
+  <!-- Blouse -->
+  <path d="M26 108 C26 86 42 78 60 78 C78 78 94 86 94 108 Z" fill="#7C3AED"/>
+</svg>
