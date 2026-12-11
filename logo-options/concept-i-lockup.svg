@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 256" width="768" height="256" role="img" aria-labelledby="Concept I-title">
+  <title id="Concept I-title">MediLens Lockup - Concept I</title>
+  <!-- Symbol on left -->
+  <g transform="translate(24, 28) scale(0.78)">
+    <!-- Circular Optical Lens Frame (evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 20
+    A 108 108 0 1 1 127.9 20 Z
+    M 128 42
+    A 86 86 0 1 0 128.1 42 Z
+  "/>
+  <!-- Inscribed Precision Monogram M -->
+  <!-- Left Stem -->
+  <rect x="66" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Right Stem -->
+  <rect x="168" y="80" width="22" height="106" rx="11" fill="#0F172A"/>
+  <!-- Diagonal V-Prism Chevron -->
+  <path fill="#0F172A" d="
+    M 88 94
+    L 128 148
+    L 168 94
+    L 168 118
+    L 128 172
+    L 88 118
+    Z
+  "/>
+  <!-- Focal Aperture / Dot at Upper Vertex -->
+  <circle cx="128" cy="80" r="14" fill="#0F172A"/>
+  </g>
+  <!-- Brand Typography -->
+  <text x="244" y="132" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="#0F172A" letter-spacing="-1.5">
+    Medi<tspan font-weight="700">Lens</tspan>
+  </text>
+  <circle cx="612" cy="106" r="8" fill="#0F172A"/>
+  <text x="246" y="176" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#64748B" letter-spacing="3.5">
+    KENALI OBAT, PAHAMI MANFAATNYA
+  </text>
+</svg>

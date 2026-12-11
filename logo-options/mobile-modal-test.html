@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+window.location.href = 'http://127.0.0.1:8000/#/beranda';
+setTimeout(() => {
+    var app = document.querySelector('[x-data]');
+    if (app && window.Alpine) {
+        var data = Alpine.(app);
+        var med = (data.medicinesList && data.medicinesList.length > 0) ? data.medicinesList[0] : (data.homeData && data.homeData.popular_medicines && data.homeData.popular_medicines[0]);
+        if (med) {
+            data.openModal(med);
+        }
+    }
+}, 1200);
+</script>
+</body>
+</html>

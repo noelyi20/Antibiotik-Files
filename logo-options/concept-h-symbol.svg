@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-h">
+  <title id="title-h">MediLens Concept H: The Infinity Dose</title>
+  <!-- Left Loop: Medi (Pill / Cross enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 88 64
+    A 64 64 0 1 0 88 192
+    C 114 192, 134 168, 150 148
+    L 134 134
+    C 122 150, 108 170, 88 170
+    A 42 42 0 1 1 88 86
+    C 108 86, 122 106, 134 122
+    L 150 108
+    C 134 88, 114 64, 88 64 Z
+  "/>
+  <!-- Right Loop: Lens (Optical focus enclosure) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 64
+    C 142 64, 122 88, 106 108
+    L 122 122
+    C 134 106, 148 86, 168 86
+    A 42 42 0 1 1 168 170
+    C 148 170, 134 150, 122 134
+    L 106 148
+    C 122 168, 142 192, 168 192
+    A 64 64 0 1 0 168 64 Z
+  "/>
+  <!-- Left Center: Medical Plus (Medi) -->
+  <path fill="#0F172A" d="
+    M 78 116
+    L 82 116 L 82 112
+    A 6 6 0 0 1 94 112
+    L 94 116 L 98 116
+    A 6 6 0 0 1 104 122
+    L 104 126 L 108 126
+    A 6 6 0 0 1 108 130
+    L 104 130 L 104 134
+    A 6 6 0 0 1 98 140
+    L 94 140 L 94 144
+    A 6 6 0 0 1 82 144
+    L 82 140 L 78 140
+    A 6 6 0 0 1 72 134
+    L 72 130 L 68 130
+    A 6 6 0 0 1 68 126
+    L 72 126 L 72 122
+    A 6 6 0 0 1 78 116 Z
+  "/>
+  <!-- Right Center: Focal Aperture (Lens) -->
+  <circle cx="168" cy="128" r="16" fill="#0F172A"/>
+  <!-- Inner negative hole in aperture -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 168 110
+    A 18 18 0 1 1 167.9 110 Z
+    M 168 120
+    A 8 8 0 1 0 168.1 120 Z
+  "/>
+</svg>

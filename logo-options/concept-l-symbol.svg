@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-l">
+  <title id="title-l">MediLens Concept L: The Capsule-Cross Iris</title>
+  <!-- Almond Eye Outer Lens Frame (Compound evenodd path) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 24 128
+    C 52 70, 96 46, 128 46
+    C 160 46, 204 70, 232 128
+    C 204 186, 160 210, 128 210
+    C 96 210, 52 186, 24 128 Z
+    M 46 128
+    C 72 82, 102 66, 128 66
+    C 154 66, 184 82, 210 128
+    C 184 174, 154 190, 128 190
+    C 102 190, 72 174, 46 128 Z
+  "/>
+  <!-- Circular Iris Aperture Ring -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 80
+    A 48 48 0 1 1 127.9 80 Z
+    M 128 88
+    A 40 40 0 1 0 128.1 88 Z
+  "/>
+  <!-- Iconic Medical Cross formed by 4 Pill Capsule Lobes -->
+  <path fill="#0F172A" d="
+    M 121 105
+    A 7 7 0 0 1 135 105
+    L 135 121
+    L 151 121
+    A 7 7 0 0 1 151 135
+    L 135 135
+    L 135 151
+    A 7 7 0 0 1 121 151
+    L 121 135
+    L 105 135
+    A 7 7 0 0 1 105 121
+    L 121 121 Z
+  "/>
+</svg>

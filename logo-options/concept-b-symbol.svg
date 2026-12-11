@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-b">
+  <title id="title-b">MediLens Concept B: The M-Lens Monogram</title>
+  <!-- Left Pillar (Capsule stem) -->
+  <rect x="36" y="44" width="44" height="168" rx="22" fill="#0F172A"/>
+  <!-- Right Pillar (Capsule stem) -->
+  <rect x="176" y="44" width="44" height="168" rx="22" fill="#0F172A"/>
+  <!-- Central optical lens arc dipping down from pillars -->
+  <path fill="#0F172A" d="
+    M 80 72
+    C 96 72, 110 88, 128 114
+    C 146 88, 160 72, 176 72
+    L 176 104
+    C 160 104, 146 122, 128 152
+    C 110 122, 96 104, 80 104
+    Z
+  "/>
+  <!-- Central optical magnifying loupe / focus aperture (true hole via evenodd) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 128 144
+    A 34 34 0 1 1 127.9 144 Z
+    M 128 160
+    A 18 18 0 1 0 128.1 160 Z
+  "/>
+  <!-- Subtle top pill connector dot (focus point) -->
+  <circle cx="128" cy="56" r="14" fill="#0F172A"/>
+</svg>

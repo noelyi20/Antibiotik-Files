@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 256" width="768" height="256" role="img" aria-labelledby="Concept E-title">
+  <title id="Concept E-title">MediLens Lockup - Concept E</title>
+  <!-- Symbol on left -->
+  <g transform="translate(24, 28) scale(0.78)">
+    <!-- Magnifying Loupe Head & Angled Handle (Unified Silhouette) -->
+  <path fill="#0F172A" fill-rule="evenodd" d="
+    M 108 34
+    A 74 74 0 0 1 176 139
+    L 219 182
+    A 16 16 0 0 1 196 205
+    L 153 162
+    A 74 74 0 1 1 108 34 Z
+    M 108 54
+    A 54 54 0 1 0 108.1 54 Z
+  "/>
+  <!-- Floating Precision Medical Cross at Center of Loupe (108, 108) -->
+  <path fill="#0F172A" d="
+    M 84 96
+    L 96 96 L 96 84
+    A 12 12 0 0 1 120 84
+    L 120 96 L 132 96
+    A 12 12 0 0 1 132 120
+    L 120 120 L 120 132
+    A 12 12 0 0 1 96 132
+    L 96 120 L 84 120
+    A 12 12 0 0 1 84 96 Z
+  "/>
+  </g>
+  <!-- Brand Typography -->
+  <text x="244" y="132" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="#0F172A" letter-spacing="-1.5">
+    Medi<tspan font-weight="700">Lens</tspan>
+  </text>
+  <circle cx="612" cy="106" r="8" fill="#0F172A"/>
+  <text x="246" y="176" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#64748B" letter-spacing="3.5">
+    KENALI OBAT, PAHAMI MANFAATNYA
+  </text>
+</svg>
